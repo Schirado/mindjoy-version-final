@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Fixed XML formatting and removed potential parsing issues -->
+    <!-- App Name -->
+    <string name="app_name">MindJoy</string>
+    <string name="app_logo">MindJoy Logo</string>
+    <string name="app_logo_description">Logotipo de MindJoy</string>
+    <string name="main_subtitle">Herramientas para el bienestar mental</string>
+
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Bienvenido de vuelta</string>
+    <string name="email">Correo electrónico</string>
+    <string name="email_hint">Ingresa tu correo</string>
+    <string name="password">Contraseña</string>
+    <string name="password_hint">Ingresa tu contraseña</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="no_account">¿No tienes una cuenta?</string>
+    <string name="create_account">Crear cuenta</string>
+
+    <!-- Register Screen -->
+    <string name="create_account_title">Crear Cuenta</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="full_name_hint">Ingresa tu nombre completo</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="confirm_password_hint">Confirma tu contraseña</string>
+    <string name="register">Registrarse</string>
+    <string name="terms_agreement">Acepto los términos y condiciones</string>
+    <string name="already_have_account">¿Ya tienes una cuenta?</string>
+    <string name="login_here">Inicia sesión aquí</string>
+
+    <!-- Main Menu -->
+    <string name="welcome_to_mindjoy">Bienvenido a MindJoy</string>
+    <string name="main_menu_subtitle">Selecciona la condición para acceder a herramientas especializadas</string>
+    <string name="profile_menu">Menú de perfil</string>
+
+    <!-- Conditions -->
+    <string name="autism">Autismo</string>
+    <string name="autism_description">Herramientas especializadas para personas con trastorno del espectro autista</string>
+    <string name="tda">TDA</string>
+    <string name="tda_description">Recursos para trastorno por déficit de atención</string>
+    <string name="tdah">TDAH</string>
+    <string name="tdah_description">Herramientas para trastorno por déficit de atención e hiperactividad</string>
+
+    <!-- Mindfulness -->
+    <string name="mindfulness">Mindfulness</string>
+    <string name="mindfulness_description">Ejercicios de atención plena y meditación para el bienestar mental</string>
+    <string name="mindfulness_tools">Herramientas de Mindfulness</string>
+    <string name="mindfulness_tools_subtitle">Selecciona la práctica que deseas realizar</string>
+    <string name="breathing_exercises">Ejercicios de Respiración</string>
+    <string name="breathing_exercises_description">Técnicas de respiración guiada para relajación</string>
+    <string name="guided_meditation">Meditación Guiada</string>
+    <string name="guided_meditation_description">Sesiones de meditación con instrucciones paso a paso</string>
+    <string name="relaxation_sounds">Sonidos de Relajación</string>
+    <string name="relaxation_sounds_description">Música y sonidos ambientales para calmar la mente</string>
+
+    <!-- Autism Menu -->
+    <string name="autism_tools">Herramientas para Autismo</string>
+    <string name="autism_tools_subtitle">Selecciona la herramienta que deseas utilizar</string>
+    <string name="pictograms">Pictogramas</string>
+    <string name="pictograms_description">Galería de pictogramas para comunicación visual</string>
+    <string name="pictogram_image">Imagen de pictograma</string>
+    <string name="therapeutic_videos">Videos Terapéuticos</string>
+    <string name="videos_description">Selección de videos educativos y terapéuticos</string>
+    <string name="video_thumbnail">Miniatura del video</string>
+    <string name="play_video">Reproducir video</string>
+
+    <!-- Common -->
+    <string name="back">Volver</string>
+    <string name="close">Cerrar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="accept">Aceptar</string>
+
+    <!-- Messages -->
+    <string name="fill_all_fields">Por favor completa todos los campos</string>
+    <string name="passwords_dont_match">Las contraseñas no coinciden</string>
+    <string name="accept_terms">Debes aceptar los términos y condiciones</string>
+    <string name="registration_successful">Registro exitoso</string>
+
+    <!-- About Us -->
+    <string name="about_us">Acerca de Nosotros</string>
+    <string name="about_us_description">MindJoy es una aplicación diseñada para brindar herramientas especializadas para personas con diferentes condiciones neurológicas.</string>
+
+    <!-- Change Password -->
+    <string name="change_password">Cambiar Contraseña</string>
+    <string name="current_password">Contraseña actual</string>
+    <string name="new_password">Nueva contraseña</string>
+    <string name="confirm_new_password">Confirmar nueva contraseña</string>
+    <string name="change_password_title">Cambiar Contraseña</string>
+
+    <!-- Interactive Pause Activity -->
+    <string name="interactive_pause">Pausa Interactiva</string>
+    <string name="interactive_pause_description" tools:ignore="Typos">Tómate un momento para relajarte y conectar contigo mismo. Este video te ayudará a encontrar la calma y renovar tu energía.</string>
+    <string name="pause_video">Pausar Video</string>
+    <string name="back_to_home">← Volver al Inicio</string>
+
+    <string name="back_button_description">Botón volver</string>
+    <string name="mindjoy_logo_description">Logo de MindJoy</string>
+    <string name="hint_current_password">Ingresa tu contraseña actual</string>
+    <string name="hint_new_password">Ingresa tu nueva contraseña</string>
+    <string name="hint_confirm_password">Confirma tu nueva contraseña</string>
+
+    <string name="about_us_title">Acerca de Nosotros</string>
+
+    <string name="team_title">Nuestro Equipo</string>
+    <string name="developers_title">Desarrolladores</string>
+    <string name="developers_description">
+        Somos dos estudiantes apasionados de la Escuela de Educación Técnica Número 3139,
+        comprometidos con crear soluciones tecnológicas que marquen una diferencia real en la vida de las personas.
+    </string>
+
+    <string name="support_team_title">Equipo de Apoyo</string>
+    <string name="psychopedagogue_title">Psicopedagoga</string>
+    <string name="psychopedagogue_description">
+        Contamos con el invaluable apoyo de una psicopedagoga especializada,
+        quien nos guía en el desarrollo de herramientas educativas efectivas
+        y adaptadas a diferentes necesidades de aprendizaje.
+    </string>
+
+    <string name="specialized_teacher_title">Profesora Especializada</string>
+    <string name="specialized_teacher_description">
+        Una dedicada profesora que trabaja con niños con discapacidades físicas y mentales
+        nos brinda su experiencia y conocimiento para asegurar que nuestras soluciones sean
+        verdaderamente inclusivas y accesibles.
+    </string>
+
+    <string name="mission_title">Nuestra Misión</string>
+    <string name="mission_description">
+        En MindJoy, creemos que la tecnología debe ser una herramienta de inclusión y apoyo.
+        Trabajamos para desarrollar soluciones que ayuden a niños y jóvenes con diferentes capacidades
+        a alcanzar su máximo potencial, siempre con el respaldo de profesionales especializados
+        en educación y psicopedagogía.
+    </string>
+
+    <string name="change_password_button">Cambiar Contraseña</string>
+    <string name="somos_dos_estudiantes_apasionados_de_la_escuela_de_educaci_n_t_cnica_n_mero_3139_comprometidos_con_crear_soluciones_tecnol_gicas_que_marquen_una_diferencia_real_en_la_vida_de_las_personas">Somos dos estudiantes apasionados de la Escuela de Educación Técnica Número 3139, comprometidos con crear soluciones tecnológicas que marquen una diferencia real en la vida de las personas.</string>
+    <string name="mindjoy_logo">MindJoy Logo</string>
+    <string name="acerca_de_nosotros">Acerca de Nosotros</string>
+    <string name="pictogramas">Pictogramas</string>
+    <string name="en_mindjoy_creemos_que_la_tecnolog_a_debe_ser_una_herramienta_de_inclusi_n_y_apoyo_trabajamos_para_desarrollar_soluciones_que_ayuden_a_ni_os_y_j_venes_con_diferentes_capacidades_a_alcanzar_su_m_ximo_potencial_siempre_con_el_respaldo_de_profesionales_especializados_en_educaci_n_y_psicopedagog_a">En MindJoy, creemos que la tecnología debe ser una herramienta de inclusión y apoyo. Trabajamos para desarrollar soluciones que ayuden a niños y jóvenes con diferentes capacidades a alcanzar su máximo potencial, siempre con el respaldo de profesionales especializados en educación y psicopedagogía.</string>
+    <string name="volver_al_inicio">Volver al Inicio</string>
+    <string name="nuestra_mission">Nuestra Mission</string>
+    <string name="una_dedicada_profesora_que_trabaja_con_ni_os_con_discapacidades_f_sicas_y_mentales_nos_brinda_su_experiencia_y_conocimiento_para_asegurar_que_nuestras_soluciones_sean_verdaderamente_inclusivas_y_accesibles">Una dedicada profesora que trabaja con niños con discapacidades físicas y mentales nos brinda su experiencia y conocimiento para asegurar que nuestras soluciones sean verdaderamente inclusivas y accesibles.</string>
+    <string name="profesora_especializada">Profesora Especializada</string>
+    <string name="contamos_con_el_invaluable_apoyo_de_una_psicopedagoga_especializada_quien_nos_gu_a_en_el_desarrollo_de_herramientas_educativas_efectivas_y_adaptadas_a_diferentes_necesidades_de_aprendizaje">Contamos con el invaluable apoyo de una psicopedagoga especializada, quien nos guía en el desarrollo de herramientas educativas efectivas y adaptadas a diferentes necesidades de aprendizaje.</string>
+    <string name="psicopedagoga">Psicopedagoga</string>
+    <string name="equipo_de_apoyo">Equipo de Apoyo</string>
+    <string name="desarrolladores">Desarrolladores</string>
+    <string name="nuestro_equipo">Nuestro Equipo</string>
+
+    <!-- Added logout string -->
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Calendar -->
+    <string name="calendar">Calendario</string>
+    <string name="calendar_description">Organiza tus actividades y agrega notas personales</string>
+    <string name="calendar_title">Mi Calendario</string>
+    <string name="calendar_subtitle">Selecciona una fecha y agrega tus notas</string>
+    <string name="notes_for_date">Notas para:</string>
+    <string name="add_note">Agregar Nota</string>
+    <string name="enter_note">Escribe tu nota aquí...</string>
+    <string name="delete_note">Eliminar nota</string>
+    <string name="no_notes">No hay notas para esta fecha</string>
+
+    <!-- Admin Panel -->
+    <string name="admin">Admin</string>
+    <string name="admin_panel">Panel de Administración</string>
+    <string name="registered_users">Usuarios Registrados</string>
+
+</resources>

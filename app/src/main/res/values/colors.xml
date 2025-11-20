@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MindJoy Color Palette -->
+    <color name="primary_pink">#ff9a9e</color>
+    <color name="primary_light_pink">#fecfef</color>
+    <color name="primary_purple">#7c3aed</color>
+    <color name="primary_light_purple">#a855f7</color>
+    
+    <!-- Background Colors -->
+    <color name="background_gradient_start">#ff9a9e</color>
+    <color name="background_gradient_middle">#fecfef</color>
+    <color name="background_gradient_end">#fecfef</color>
+    
+    <!-- Glass Effect Colors -->
+    <color name="glass_background">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_background_hover">#26FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#555555</color>
+    <color name="text_tertiary">#666666</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_placeholder">#99333333</color>
+    
+    <!-- Condition Colors -->
+    <color name="autism_primary">#87CEEB</color>
+    <color name="autism_light">#ADD8E6</color>
+    <color name="tda_primary">#FFDAB9</color>
+    <color name="tda_light">#FFE4C4</color>
+    <color name="tdah_primary">#90EE90</color>
+    <color name="tdah_light">#98FB98</color>
+    
+    <!-- Button Colors -->
+    <color name="button_gradient_start">#ff6b6b</color>
+    <color name="button_gradient_end">#ee5a24</color>
+    <color name="button_success_start">#10b981</color>
+    <color name="button_success_end">#34d399</color>
+    
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Status Bar -->
+    <color name="status_bar_color">#E6ff9a9e</color>
+</resources>
